@@ -3,6 +3,9 @@ on:
   schedule:
     - cron: '*/15 * * * *'
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['ig_list.request']
 concurrency:
   group: publish
   cancel-in-progress: false
@@ -25,13 +28,18 @@ jobs:
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+      - name: list instagram reels (only when ig_list.request exists)
+        if: always()
+        run: python3 ig_list.py
+        env:
+          META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
       - name: save queue state
         if: always()
         run: |
-          git diff --quiet queue.json && exit 0
+          git add -A
+          git diff --cached --quiet && exit 0
           git config user.name "pavane-media"
           git config user.email "actions@users.noreply.github.com"
-          git add queue.json
           git commit -m "queue 상태 갱신"
           for i in 1 2 3; do git pull --rebase && git push && exit 0; sleep 5; done
           exit 1
