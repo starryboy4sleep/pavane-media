@@ -51,6 +51,23 @@
         "description": "Pavane, the alarm that never starts.\nhttps://pavaneapp.com\n\n#sleep #alarm #morningroutine #cozy #sheep",
         "ai": false
       }
+    },
+    {
+      "id": "feed5-reel-api-first",
+      "at": "2026-12-08T22:00:00+09:00",
+      "kind": "reel",
+      "file": "ig/pavane-feed5-reel.mp4",
+      "cover": "ig/pavane-feed5-cover.jpg",
+      "caption": "Try Pavane free. Link in bio.\n\nSleep music that becomes your alarm.\n\n#bedtime #childhood #adulting #relatable #cozy",
+      "status": "draft",
+      "note": "Meta API 첫 실제 게시 후보 (12-07 본인 \"준비해\"). draft는 publish.py가 안 봄. 밤 렌더 뒤 영상을 넣고, 본인이 '올려'라고 하면 시각을 정해 pending으로 바꾼다. 업로드 방식 비교용: method=api",
+      "method": "api",
+      "youtube": {
+        "title": "bedtime as a kid vs bedtime now #shorts",
+        "description": "Pavane, the alarm that never starts.\nhttps://pavaneapp.com\n\n#bedtime #childhood #adulting #relatable #cozy",
+        "ai": false
+      },
+      "yt_status": "draft"
     }
   ]
 }
