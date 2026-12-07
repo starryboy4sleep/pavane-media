@@ -38,6 +38,19 @@
         "description": "Pavane, the alarm that never starts.\nhttps://pavaneapp.com\n\nSource: Tamaki et al., Current Biology, 2016\n\n#sleep #travel #hotel #sleepscience #cozy",
         "ai": true
       }
+    },
+    {
+      "id": "yt-catchup-alarms1125",
+      "at": "2026-12-12T22:00:00+09:00",
+      "kind": "reel",
+      "file": "ig/igreel-18063228971806500.mp4",
+      "status": "yt-only",
+      "note": "쇼츠 따라잡기: 인스타 11-25 릴스. 원본은 맥에 있어 인스타가 다시 인코딩한 720p 판을 씀. publish.py는 pending만 보므로 인스타엔 다시 안 올라감",
+      "youtube": {
+        "title": "be honest, how many alarms did it take you this morning? #shorts",
+        "description": "Pavane, the alarm that never starts.\nhttps://pavaneapp.com\n\n#sleep #alarm #morningroutine #cozy #sheep",
+        "ai": false
+      }
     }
   ]
 }
