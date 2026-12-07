@@ -2,6 +2,7 @@
   "posts": [
     {
       "id": "yt-catchup-somni3",
+      "reel": "somni-ep3-nap",
       "at": "2026-12-07T22:00:00+09:00",
       "kind": "reel",
       "file": "ig/pavane-somni3-1206.mp4",
@@ -18,6 +19,7 @@
     },
     {
       "id": "yt-catchup-talk2",
+      "reel": "talk-ep2-snooze",
       "at": "2026-12-08T22:00:00+09:00",
       "kind": "reel",
       "file": "ig/talk2.mp4",
@@ -31,6 +33,7 @@
     },
     {
       "id": "yt-catchup-talk3",
+      "reel": "talk-ep3-new-place",
       "at": "2026-12-09T22:00:00+09:00",
       "kind": "reel",
       "file": "ig/pavane-talk3-1202-v3.mp4",
@@ -44,6 +47,7 @@
     },
     {
       "id": "yt-catchup-alarms1125",
+      "reel": "somni-ep2",
       "at": "2026-12-12T22:00:00+09:00",
       "kind": "reel",
       "file": "ig/igreel-18063228971806500.mp4",
@@ -57,6 +61,7 @@
     },
     {
       "id": "feed5-reel-api-first",
+      "reel": "feed-meme-5-reel",
       "at": "2026-12-08T22:00:00+09:00",
       "kind": "reel",
       "file": "ig/pavane-feed5-reel.mp4",
