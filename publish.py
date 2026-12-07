@@ -1,6 +1,7 @@
 """queue.json 에서 시각이 된 글을 @pavaneapp 에 올린다 (Meta 공식 게시 API).
 
   python3 publish.py            시각이 된 pending 글을 올린다 (GitHub Actions 가 15분마다 실행)
+  kind: reel / image / story (스토리는 사진 또는 영상 하나, 캡션 없음)
   python3 publish.py --dry-run  아무것도 올리지 않고, 대기열 검사와 "지금 돌리면 무엇을 올릴지"만 출력
 
 토큰: 환경 변수 META_PAGE_TOKEN (GitHub 저장소 secret). 올릴 글이 없으면 토큰 없이 그냥 끝난다.
@@ -54,8 +55,8 @@ def problems(p):
     """올리기 전에 잡을 수 있는 문제. Meta 문서 기준: 사진·커버는 JPEG 만, 캡션 2200자·해시태그 30개."""
     out = []
     kind, f = p.get('kind'), p.get('file', '')
-    if kind not in ('reel', 'image'):
-        out.append(f'kind 는 reel 또는 image: {kind}')
+    if kind not in ('reel', 'image', 'story'):
+        out.append(f'kind 는 reel, image, story 중 하나: {kind}')
     for name in filter(None, [f, p.get('cover')]):
         if not name.isascii():
             out.append(f'파일 이름은 영문·숫자만: {name}')
@@ -64,12 +65,17 @@ def problems(p):
     jpg = ('.jpg', '.jpeg')
     if kind == 'image' and not f.lower().endswith(jpg):
         out.append(f'사진은 JPEG 만 됨: {f}')
+    if kind == 'story':
+        if not f.lower().endswith(jpg + ('.mp4',)):
+            out.append(f'스토리는 JPEG 또는 mp4: {f}')
+        if p.get('caption') or p.get('cover'):
+            out.append('스토리는 캡션·커버를 못 붙임 (API에 칸이 없음)')
     if p.get('cover') and not p['cover'].lower().endswith(jpg):
         out.append(f"커버는 JPEG 만 됨: {p['cover']}")
-    if kind == 'reel' and not out:
-        if not f.lower().endswith('.mp4'):
-            out.append(f'릴스는 mp4: {f}')
-        elif not moov_first(os.path.join(HERE, f)):
+    if kind == 'reel' and not f.lower().endswith('.mp4'):
+        out.append(f'릴스는 mp4: {f}')
+    if f.lower().endswith('.mp4') and kind in ('reel', 'story') and not out:
+        if not moov_first(os.path.join(HERE, f)):
             out.append(f'moov 가 앞에 없음 (ffmpeg -movflags +faststart 로 다시): {f}')
     cap = p.get('caption', '')
     if len(cap) > 2200 or cap.count('#') > 30:
@@ -84,7 +90,12 @@ def problems(p):
 
 def publish(ig, p):
     params = {'caption': p.get('caption', '')}
-    if p['kind'] == 'reel':
+    if p['kind'] == 'story':
+        # 스토리: 사진 또는 영상 하나, 캡션·스티커 없음
+        params = {'media_type': 'STORIES'}
+        key = 'video_url' if p['file'].lower().endswith('.mp4') else 'image_url'
+        params[key] = RAW + p['file']
+    elif p['kind'] == 'reel':
         params.update(media_type='REELS', video_url=RAW + p['file'], share_to_feed='true')
         if p.get('cover'):
             params['cover_url'] = RAW + p['cover']
@@ -137,7 +148,7 @@ for p in due:
         p['status'] = 'missed'
         print(f"[{p['id']}] 예약 시각에서 6시간 넘게 지나 올리지 않음")
         failed = True
-    elif p.get('caption') in recent:
+    elif p['kind'] != 'story' and p.get('caption') in recent:
         p['status'] = 'failed'
         p['error'] = '같은 캡션 글이 24시간 안에 이미 올라가 있어 올리지 않음'
         print(f"[{p['id']}] {p['error']}")

@@ -12,3 +12,9 @@ Pavane 인스타 게시용 파일. 인스타에 공개될 파일만 넣는다.
 - 한 글은 한 번만 시도. 제목 100자, `< >` 못 씀, 예약 시각에서 6시간 넘으면 `missed`
 - 비밀값: `YT_CLIENT_ID`·`YT_CLIENT_SECRET`·`YT_REFRESH_TOKEN`. 맥에서 한 번 `python3 yt_secrets.py <클라이언트 json> <토큰 json>`
 - 올리기 전 검사: `python3 publish_yt.py --dry-run`
+
+## 스토리 (2026-12-07)
+
+- `kind: "story"`, `file`은 JPEG 또는 mp4(`+faststart`) 하나. 캡션·커버·스티커(링크·투표·음악·멘션)는 API로 못 붙여서 넣으면 검사에서 막힌다
+- 세로 1080x1920 권장. 스토리는 24시간 뒤 사라지고, 같은 캡션 중복 검사는 건너뛴다
+- 주간 묶음: 결재함 카드 하나(`marketing-stories-<주 시작일>`)에 7개를 싣고 `예약해` 한 번으로 7개 모두 대기열에 넣는다
