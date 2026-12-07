@@ -18,6 +18,13 @@ jobs:
         run: python3 publish.py
         env:
           META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
+      - name: publish due shorts (YouTube)
+        if: always()
+        run: python3 publish_yt.py
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
       - name: save queue state
         if: always()
         run: |
