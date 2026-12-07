@@ -1,0 +1,30 @@
+name: publish
+on:
+  schedule:
+    - cron: '*/15 * * * *'
+  workflow_dispatch:
+concurrency:
+  group: publish
+  cancel-in-progress: false
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: publish due posts
+        run: python3 publish.py
+        env:
+          META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
+      - name: save queue state
+        if: always()
+        run: |
+          git diff --quiet queue.json && exit 0
+          git config user.name "pavane-media"
+          git config user.email "actions@users.noreply.github.com"
+          git add queue.json
+          git commit -m "queue 상태 갱신"
+          for i in 1 2 3; do git pull --rebase && git push && exit 0; sleep 5; done
+          exit 1
