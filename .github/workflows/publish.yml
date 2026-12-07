@@ -1,7 +1,8 @@
 name: publish
 on:
   schedule:
-    - cron: '*/15 * * * *'
+    # 정각(:00 :15 …)은 GitHub가 붐벼 건너뛰기 쉬움. 12-07 예약 실행이 4시간 넘게 0회라 비켜 놓음
+    - cron: '7,22,37,52 * * * *'
   workflow_dispatch:
   push:
     branches: [main]
