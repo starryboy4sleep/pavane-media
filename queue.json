@@ -1,3 +1,43 @@
 {
-  "posts": []
+  "posts": [
+    {
+      "id": "yt-catchup-somni3",
+      "at": "2026-12-07T22:00:00+09:00",
+      "kind": "reel",
+      "file": "ig/pavane-somni3-1206.mp4",
+      "status": "yt-only",
+      "note": "쇼츠 따라잡기: 인스타에는 12-06 21:00에 이미 올라감. publish.py는 status pending만 보므로 인스타엔 다시 안 올라감",
+      "youtube": {
+        "title": "be honest, how many hours was your last \"5 minute\" nap? #shorts",
+        "description": "Pavane, the alarm that never starts.\nhttps://pavaneapp.com\n\n#sleep #nap #alarm #cozy #sheep",
+        "ai": false
+      }
+    },
+    {
+      "id": "yt-catchup-talk2",
+      "at": "2026-12-08T22:00:00+09:00",
+      "kind": "reel",
+      "file": "ig/talk2.mp4",
+      "status": "yt-only",
+      "note": "쇼츠 따라잡기: 인스타에는 11-29 22:00에 이미 올라감. publish.py는 status pending만 보므로 인스타엔 다시 안 올라감",
+      "youtube": {
+        "title": "team snooze or team up? #shorts",
+        "description": "Pavane, the alarm that never starts.\nhttps://pavaneapp.com\n\nSources: Ogawa et al., J Physiol Anthropol, 2022 / Sundelin et al., J Sleep Res, 2023\n\n#sleep #snooze #alarm #morningroutine #sleepscience",
+        "ai": true
+      }
+    },
+    {
+      "id": "yt-catchup-talk3",
+      "at": "2026-12-09T22:00:00+09:00",
+      "kind": "reel",
+      "file": "ig/pavane-talk3-1202-v3.mp4",
+      "status": "yt-only",
+      "note": "쇼츠 따라잡기: 인스타에는 12-02 22:00에 이미 올라감. publish.py는 status pending만 보므로 인스타엔 다시 안 올라감",
+      "youtube": {
+        "title": "why you sleep worse the first night in a hotel #shorts",
+        "description": "Pavane, the alarm that never starts.\nhttps://pavaneapp.com\n\nSource: Tamaki et al., Current Biology, 2016\n\n#sleep #travel #hotel #sleepscience #cozy",
+        "ai": true
+      }
+    }
+  ]
 }
