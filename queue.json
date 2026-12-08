@@ -76,6 +76,62 @@
         "ai": false
       },
       "yt_status": "draft"
+    },
+    {
+      "id": "story-1208",
+      "at": "2026-12-08T21:30:00+09:00",
+      "kind": "story",
+      "file": "ig/story-1208.jpg",
+      "status": "pending",
+      "note": "결재함 marketing-stories-1208 예약해 (12-08)"
+    },
+    {
+      "id": "story-1209",
+      "at": "2026-12-09T21:30:00+09:00",
+      "kind": "story",
+      "file": "ig/story-1209.jpg",
+      "status": "pending",
+      "note": "결재함 marketing-stories-1208 예약해 (12-08)"
+    },
+    {
+      "id": "story-1210",
+      "at": "2026-12-10T21:30:00+09:00",
+      "kind": "story",
+      "file": "ig/story-1210.jpg",
+      "status": "pending",
+      "note": "결재함 marketing-stories-1208 예약해 (12-08)"
+    },
+    {
+      "id": "story-1211",
+      "at": "2026-12-11T21:30:00+09:00",
+      "kind": "story",
+      "file": "ig/story-1211.jpg",
+      "status": "pending",
+      "note": "결재함 marketing-stories-1208 예약해 (12-08)"
+    },
+    {
+      "id": "story-1212",
+      "at": "2026-12-12T21:30:00+09:00",
+      "kind": "story",
+      "file": "ig/story-1212.jpg",
+      "status": "pending",
+      "note": "결재함 marketing-stories-1208 예약해 (12-08)"
+    },
+    {
+      "id": "story-1213",
+      "at": "2026-12-13T21:30:00+09:00",
+      "kind": "story",
+      "file": "ig/story-1213.jpg",
+      "status": "pending",
+      "note": "결재함 marketing-stories-1208 예약해 (12-08)"
+    },
+    {
+      "id": "story-1214",
+      "at": "2026-12-14T21:30:00+09:00",
+      "kind": "story",
+      "file": "ig/story-1214.jpg",
+      "status": "pending",
+      "note": "결재함 marketing-stories-1208 예약해 (12-08)"
     }
   ]
 }
