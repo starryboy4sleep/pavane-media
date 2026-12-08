@@ -62,20 +62,20 @@
     {
       "id": "feed5-reel-api-first",
       "reel": "feed-meme-5-reel",
-      "at": "2026-12-08T22:00:00+09:00",
+      "at": "2026-12-09T22:00:00+09:00",
       "kind": "reel",
       "file": "ig/pavane-feed5-reel.mp4",
       "cover": "ig/pavane-feed5-cover.jpg",
       "caption": "Try Pavane free. Link in bio.\n\nSleep music that becomes your alarm.\n\n#bedtime #childhood #adulting #relatable #cozy",
-      "status": "draft",
-      "note": "Meta API 첫 실제 게시 후보 (12-07 본인 \"준비해\"). draft는 publish.py가 안 봄. 밤 렌더 뒤 영상을 넣고, 본인이 '올려'라고 하면 시각을 정해 pending으로 바꾼다. 업로드 방식 비교용: method=api",
+      "status": "pending",
+      "note": "결재함 소셜 피드백 \"올려\" (12-08 21:13). 12-08 22:00은 자막 카드 1편과 겹쳐 12-09 22:00으로 (Claude가 정함). method=api",
       "method": "api",
       "youtube": {
         "title": "bedtime as a kid vs bedtime now #shorts",
         "description": "Pavane, the alarm that never starts.\nhttps://pavaneapp.com\n\n#bedtime #childhood #adulting #relatable #cozy",
         "ai": false
       },
-      "yt_status": "draft"
+      "yt_status": "pending"
     },
     {
       "id": "story-1208",
