@@ -132,6 +132,23 @@
       "file": "ig/story-1214.jpg",
       "status": "pending",
       "note": "결재함 marketing-stories-1208 예약해 (12-08)"
+    },
+    {
+      "id": "captioncard1-1208",
+      "reel": "caption-card-1",
+      "at": "2026-12-08T22:00:00+09:00",
+      "kind": "reel",
+      "file": "ig/pavane-captioncard1-1208.mp4",
+      "cover": "ig/pavane-captioncard1-1208-cover.jpg",
+      "caption": "still groggy 20 minutes after your alarm?\n\nPavane plays sleep music all night and slowly turns it into your wake-up. No alarm ever starts. Link in bio.\n\nSources: Hilditch & McHill, Nat Sci Sleep, 2019 / McFarlane et al., PLOS One, 2020\n\n#sleepmusic #alarmapp #sleepinertia #ambient",
+      "status": "pending",
+      "note": "결재함 marketing-caption-card-1-schedule 맥 세션에서 넣어 (12-08)",
+      "method": "api",
+      "youtube": {
+        "title": "still groggy 20 minutes after your alarm? #shorts",
+        "description": "Pavane, the alarm that never starts.\nhttps://pavaneapp.com\n\nSources: Hilditch & McHill, Nat Sci Sleep, 2019 / McFarlane et al., PLOS One, 2020\n\n#sleep #alarm #sleepinertia #morningroutine",
+        "ai": false
+      }
     }
   ]
 }
