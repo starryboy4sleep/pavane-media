@@ -46,7 +46,10 @@
         "title": "why you sleep worse the first night in a hotel #shorts",
         "description": "Pavane, the alarm that never starts.\nhttps://pavaneapp.com\n\nSource: Tamaki et al., Current Biology, 2016\n\n#sleep #travel #hotel #sleepscience #cozy",
         "ai": true
-      }
+      },
+      "yt_status": "published",
+      "yt_url": "https://youtube.com/shorts/64b7piI9-9w",
+      "yt_published_at": "2026-12-09T13:16:10+00:00"
     },
     {
       "id": "yt-catchup-alarms1125",
@@ -70,7 +73,7 @@
       "file": "ig/pavane-feed5-reel-8s.mp4",
       "cover": "ig/pavane-feed5-cover.jpg",
       "caption": "Try Pavane free. Link in bio.\n\nSleep music that becomes your alarm.\n\n#bedtime #childhood #adulting #relatable #cozy",
-      "status": "pending",
+      "status": "published",
       "note": "결재함 소셜 피드백 \"올려\" (12-08 21:13). 12-08 22:00은 자막 카드 1편과 겹쳐 12-09 22:00으로 (Claude가 정함). method=api / 12-09 결재함 \"8초판으로 바꿔\" → 8초판으로 교체",
       "method": "api",
       "youtube": {
@@ -78,7 +81,11 @@
         "description": "Pavane, the alarm that never starts.\nhttps://pavaneapp.com\n\n#bedtime #childhood #adulting #relatable #cozy",
         "ai": false
       },
-      "yt_status": "pending"
+      "yt_status": "published",
+      "permalink": "https://www.instagram.com/reel/Dguqd7cNWvr/",
+      "published_at": "2026-12-09T13:16:08+00:00",
+      "yt_url": "https://youtube.com/shorts/ji3wTa6NGZM",
+      "yt_published_at": "2026-12-09T13:16:11+00:00"
     },
     {
       "id": "story-1208",
