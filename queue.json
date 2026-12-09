@@ -95,8 +95,10 @@
       "at": "2026-12-09T21:30:00+09:00",
       "kind": "story",
       "file": "ig/story-1209.jpg",
-      "status": "pending",
-      "note": "결재함 marketing-stories-1208 예약해 (12-08)"
+      "status": "published",
+      "note": "결재함 marketing-stories-1208 예약해 (12-08)",
+      "permalink": "https://www.instagram.com/stories/pavaneapp/4048341009083238427",
+      "published_at": "2026-12-09T12:38:03+00:00"
     },
     {
       "id": "story-1210",
