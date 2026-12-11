@@ -1,0 +1,92 @@
+{
+ "_about": "틱톡 예약 기록. 게시는 Metricool(브랜드 7689009)이 함. Claude가 Metricool에 예약할 때마다 여기에 한 줄 넣는다. 결재함 소셜 탭(app/tools/social_sync.py)이 읽음",
+ "posts": [
+  {
+   "id": "tt-somni3-1211",
+   "at": "2026-12-11T21:00:00+09:00",
+   "title": "how long was your last \"5 minute\" nap?",
+   "file": "tiktok/pavane-tt-somni3.mp4",
+   "metricool_id": 461956163
+  },
+  {
+   "id": "tt-talk1-1212",
+   "at": "2026-12-12T21:00:00+09:00",
+   "title": "why do I feel worse right after waking up?",
+   "file": "tiktok/pavane-tt-talk1.mp4",
+   "metricool_id": 463419088
+  },
+  {
+   "id": "tt-feed5-1213",
+   "at": "2026-12-13T21:00:00+09:00",
+   "title": "bedtime as a kid vs bedtime now",
+   "file": "tiktok/pavane-tt-feed5.mp4",
+   "metricool_id": 461956177
+  },
+  {
+   "id": "tt-diary-student-1213",
+   "at": "2026-12-13T22:00:00+09:00",
+   "title": "tag the friend who is the whole group project",
+   "file": "tiktok/pavane-tt-diary-student.mp4",
+   "metricool_id": 463417987,
+   "group": "diary-student-1213"
+  },
+  {
+   "id": "tt-somni4-1214",
+   "at": "2026-12-14T22:00:00+09:00",
+   "title": "me at 2 am, still counting sheep",
+   "file": "tiktok/pavane-tt-somni4.mp4",
+   "metricool_id": 463417996,
+   "group": "somni4-1214"
+  },
+  {
+   "id": "tt-talk2-1215",
+   "at": "2026-12-15T21:00:00+09:00",
+   "title": "team snooze or team up?",
+   "file": "tiktok/pavane-tt-talk2.mp4",
+   "metricool_id": 461956192
+  },
+  {
+   "id": "tt-somni1-1216",
+   "at": "2026-12-16T21:00:00+09:00",
+   "title": "send this to someone who snoozes 5 times",
+   "file": "tiktok/pavane-tt-somni1.mp4",
+   "metricool_id": 463419095
+  },
+  {
+   "id": "tt-captioncard1-1217",
+   "at": "2026-12-17T21:00:00+09:00",
+   "title": "still groggy 20 minutes after your alarm?",
+   "file": "tiktok/pavane-tt-captioncard1.mp4",
+   "metricool_id": 463419105
+  },
+  {
+   "id": "tt-feed4-1218",
+   "at": "2026-12-18T22:00:00+09:00",
+   "title": "the perfectionist vs the beginner",
+   "file": "tiktok/pavane-tt-feed4.mp4",
+   "metricool_id": 463418004,
+   "group": "feed4-reel-1218"
+  },
+  {
+   "id": "tt-talk3-1219",
+   "at": "2026-12-19T21:00:00+09:00",
+   "title": "why you sleep worse the first night in a hotel",
+   "file": "tiktok/pavane-tt-talk3.mp4",
+   "metricool_id": 463419123
+  },
+  {
+   "id": "tt-somni2-1220",
+   "at": "2026-12-20T21:00:00+09:00",
+   "title": "how many alarms did it take you this morning?",
+   "file": "tiktok/pavane-tt-somni2.mp4",
+   "metricool_id": 463419131
+  },
+  {
+   "id": "tt-diary-office-1221",
+   "at": "2026-12-21T21:00:00+09:00",
+   "title": "tag the coworker who calls a 40-minute meeting a \"quick sync\"",
+   "file": "tiktok/pavane-tt-diary-office.mp4",
+   "metricool_id": 463419145
+  }
+ ]
+}
