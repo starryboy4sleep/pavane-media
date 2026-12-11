@@ -1,173 +1,218 @@
 {
-  "posts": [
-    {
-      "id": "yt-catchup-somni3",
-      "reel": "somni-ep3-nap",
-      "at": "2026-12-07T22:00:00+09:00",
-      "kind": "reel",
-      "file": "ig/pavane-somni3-1206.mp4",
-      "status": "yt-only",
-      "note": "쇼츠 따라잡기: 인스타에는 12-06 21:00에 이미 올라감. publish.py는 status pending만 보므로 인스타엔 다시 안 올라감",
-      "youtube": {
-        "title": "be honest, how many hours was your last \"5 minute\" nap? #shorts",
-        "description": "Pavane, the alarm that never starts.\nhttps://pavaneapp.com\n\n#sleep #nap #alarm #cozy #sheep",
-        "ai": false
-      },
-      "yt_status": "published",
-      "yt_url": "https://youtube.com/shorts/WkcmZm33icg",
-      "yt_published_at": "2026-12-07T13:58:52+00:00"
-    },
-    {
-      "id": "yt-catchup-talk2",
-      "reel": "talk-ep2-snooze",
-      "at": "2026-12-08T22:00:00+09:00",
-      "kind": "reel",
-      "file": "ig/talk2.mp4",
-      "status": "yt-only",
-      "note": "쇼츠 따라잡기: 인스타에는 11-29 22:00에 이미 올라감. publish.py는 status pending만 보므로 인스타엔 다시 안 올라감",
-      "youtube": {
-        "title": "team snooze or team up? #shorts",
-        "description": "Pavane, the alarm that never starts.\nhttps://pavaneapp.com\n\nSources: Ogawa et al., J Physiol Anthropol, 2022 / Sundelin et al., J Sleep Res, 2023\n\n#sleep #snooze #alarm #morningroutine #sleepscience",
-        "ai": true
-      },
-      "yt_status": "published",
-      "yt_url": "https://youtube.com/shorts/e-8Pi4DVj_4",
-      "yt_published_at": "2026-12-08T14:53:18+00:00"
-    },
-    {
-      "id": "yt-catchup-talk3",
-      "reel": "talk-ep3-new-place",
-      "at": "2026-12-09T22:00:00+09:00",
-      "kind": "reel",
-      "file": "ig/pavane-talk3-1202-v3.mp4",
-      "status": "yt-only",
-      "note": "쇼츠 따라잡기: 인스타에는 12-02 22:00에 이미 올라감. publish.py는 status pending만 보므로 인스타엔 다시 안 올라감",
-      "youtube": {
-        "title": "why you sleep worse the first night in a hotel #shorts",
-        "description": "Pavane, the alarm that never starts.\nhttps://pavaneapp.com\n\nSource: Tamaki et al., Current Biology, 2016\n\n#sleep #travel #hotel #sleepscience #cozy",
-        "ai": true
-      },
-      "yt_status": "published",
-      "yt_url": "https://youtube.com/shorts/64b7piI9-9w",
-      "yt_published_at": "2026-12-09T13:16:10+00:00"
-    },
-    {
-      "id": "yt-catchup-alarms1125",
-      "reel": "somni-ep2",
-      "at": "2026-12-12T22:00:00+09:00",
-      "kind": "reel",
-      "file": "ig/igreel-18063228971806500.mp4",
-      "status": "yt-only",
-      "note": "쇼츠 따라잡기: 인스타 11-25 릴스. 원본은 맥에 있어 인스타가 다시 인코딩한 720p 판을 씀. publish.py는 pending만 보므로 인스타엔 다시 안 올라감",
-      "youtube": {
-        "title": "be honest, how many alarms did it take you this morning? #shorts",
-        "description": "Pavane, the alarm that never starts.\nhttps://pavaneapp.com\n\n#sleep #alarm #morningroutine #cozy #sheep",
-        "ai": false
-      }
-    },
-    {
-      "id": "feed5-reel-api-first",
-      "reel": "feed-meme-5-reel",
-      "at": "2026-12-09T22:00:00+09:00",
-      "kind": "reel",
-      "file": "ig/pavane-feed5-reel-8s.mp4",
-      "cover": "ig/pavane-feed5-cover.jpg",
-      "caption": "Try Pavane free. Link in bio.\n\nSleep music that becomes your alarm.\n\n#bedtime #childhood #adulting #relatable #cozy",
-      "status": "published",
-      "note": "결재함 소셜 피드백 \"올려\" (12-08 21:13). 12-08 22:00은 자막 카드 1편과 겹쳐 12-09 22:00으로 (Claude가 정함). method=api / 12-09 결재함 \"8초판으로 바꿔\" → 8초판으로 교체",
-      "method": "api",
-      "youtube": {
-        "title": "bedtime as a kid vs bedtime now #shorts",
-        "description": "Pavane, the alarm that never starts.\nhttps://pavaneapp.com\n\n#bedtime #childhood #adulting #relatable #cozy",
-        "ai": false
-      },
-      "yt_status": "published",
-      "permalink": "https://www.instagram.com/reel/Dguqd7cNWvr/",
-      "published_at": "2026-12-09T13:16:08+00:00",
-      "yt_url": "https://youtube.com/shorts/ji3wTa6NGZM",
-      "yt_published_at": "2026-12-09T13:16:11+00:00"
-    },
-    {
-      "id": "story-1208",
-      "at": "2026-12-08T21:30:00+09:00",
-      "kind": "story",
-      "file": "ig/story-1208.jpg",
-      "status": "published",
-      "note": "결재함 marketing-stories-1208 예약해 (12-08)",
-      "permalink": "https://www.instagram.com/stories/pavaneapp/4047683400659520472",
-      "published_at": "2026-12-08T14:52:01+00:00"
-    },
-    {
-      "id": "story-1209",
-      "at": "2026-12-09T21:30:00+09:00",
-      "kind": "story",
-      "file": "ig/story-1209.jpg",
-      "status": "published",
-      "note": "결재함 marketing-stories-1208 예약해 (12-08)",
-      "permalink": "https://www.instagram.com/stories/pavaneapp/4048341009083238427",
-      "published_at": "2026-12-09T12:38:03+00:00"
-    },
-    {
-      "id": "story-1210",
-      "at": "2026-12-10T21:30:00+09:00",
-      "kind": "story",
-      "file": "ig/story-1210.jpg",
-      "status": "missed",
-      "note": "결재함 marketing-stories-1208 예약해 (12-08)"
-    },
-    {
-      "id": "story-1211",
-      "at": "2026-12-11T21:30:00+09:00",
-      "kind": "story",
-      "file": "ig/story-1211.jpg",
-      "status": "pending",
-      "note": "결재함 marketing-stories-1208 예약해 (12-08)"
-    },
-    {
-      "id": "story-1212",
-      "at": "2026-12-12T21:30:00+09:00",
-      "kind": "story",
-      "file": "ig/story-1212.jpg",
-      "status": "pending",
-      "note": "결재함 marketing-stories-1208 예약해 (12-08)"
-    },
-    {
-      "id": "story-1213",
-      "at": "2026-12-13T21:30:00+09:00",
-      "kind": "story",
-      "file": "ig/story-1213.jpg",
-      "status": "pending",
-      "note": "결재함 marketing-stories-1208 예약해 (12-08)"
-    },
-    {
-      "id": "story-1214",
-      "at": "2026-12-14T21:30:00+09:00",
-      "kind": "story",
-      "file": "ig/story-1214.jpg",
-      "status": "pending",
-      "note": "결재함 marketing-stories-1208 예약해 (12-08)"
-    },
-    {
-      "id": "captioncard1-1208",
-      "reel": "caption-card-1",
-      "at": "2026-12-08T22:00:00+09:00",
-      "kind": "reel",
-      "file": "ig/pavane-captioncard1-1208.mp4",
-      "cover": "ig/pavane-captioncard1-1208-cover.jpg",
-      "caption": "still groggy 20 minutes after your alarm?\n\nPavane plays sleep music all night and slowly turns it into your wake-up. No alarm ever starts. Link in bio.\n\nSources: Hilditch & McHill, Nat Sci Sleep, 2019 / McFarlane et al., PLOS One, 2020\n\n#sleepmusic #alarmapp #sleepinertia #ambient",
-      "status": "published",
-      "note": "결재함 marketing-caption-card-1-schedule 맥 세션에서 넣어 (12-08)",
-      "method": "api",
-      "youtube": {
-        "title": "still groggy 20 minutes after your alarm? #shorts",
-        "description": "Pavane, the alarm that never starts.\nhttps://pavaneapp.com\n\nSources: Hilditch & McHill, Nat Sci Sleep, 2019 / McFarlane et al., PLOS One, 2020\n\n#sleep #alarm #sleepinertia #morningroutine",
-        "ai": false
-      },
-      "permalink": "https://www.instagram.com/reel/DgsQyh8SkGK/",
-      "published_at": "2026-12-08T14:53:15+00:00",
-      "yt_status": "published",
-      "yt_url": "https://youtube.com/shorts/1MQg3MaDs_M",
-      "yt_published_at": "2026-12-08T14:53:20+00:00"
-    }
-  ]
+ "posts": [
+  {
+   "id": "yt-catchup-somni3",
+   "reel": "somni-ep3-nap",
+   "at": "2026-12-07T22:00:00+09:00",
+   "kind": "reel",
+   "file": "ig/pavane-somni3-1206.mp4",
+   "status": "yt-only",
+   "note": "쇼츠 따라잡기: 인스타에는 12-06 21:00에 이미 올라감. publish.py는 status pending만 보므로 인스타엔 다시 안 올라감",
+   "youtube": {
+    "title": "be honest, how many hours was your last \"5 minute\" nap? #shorts",
+    "description": "Pavane, the alarm that never starts.\nhttps://pavaneapp.com\n\n#sleep #nap #alarm #cozy #sheep",
+    "ai": false
+   },
+   "yt_status": "published",
+   "yt_url": "https://youtube.com/shorts/WkcmZm33icg",
+   "yt_published_at": "2026-12-07T13:58:52+00:00"
+  },
+  {
+   "id": "yt-catchup-talk2",
+   "reel": "talk-ep2-snooze",
+   "at": "2026-12-08T22:00:00+09:00",
+   "kind": "reel",
+   "file": "ig/talk2.mp4",
+   "status": "yt-only",
+   "note": "쇼츠 따라잡기: 인스타에는 11-29 22:00에 이미 올라감. publish.py는 status pending만 보므로 인스타엔 다시 안 올라감",
+   "youtube": {
+    "title": "team snooze or team up? #shorts",
+    "description": "Pavane, the alarm that never starts.\nhttps://pavaneapp.com\n\nSources: Ogawa et al., J Physiol Anthropol, 2022 / Sundelin et al., J Sleep Res, 2023\n\n#sleep #snooze #alarm #morningroutine #sleepscience",
+    "ai": true
+   },
+   "yt_status": "published",
+   "yt_url": "https://youtube.com/shorts/e-8Pi4DVj_4",
+   "yt_published_at": "2026-12-08T14:53:18+00:00"
+  },
+  {
+   "id": "yt-catchup-talk3",
+   "reel": "talk-ep3-new-place",
+   "at": "2026-12-09T22:00:00+09:00",
+   "kind": "reel",
+   "file": "ig/pavane-talk3-1202-v3.mp4",
+   "status": "yt-only",
+   "note": "쇼츠 따라잡기: 인스타에는 12-02 22:00에 이미 올라감. publish.py는 status pending만 보므로 인스타엔 다시 안 올라감",
+   "youtube": {
+    "title": "why you sleep worse the first night in a hotel #shorts",
+    "description": "Pavane, the alarm that never starts.\nhttps://pavaneapp.com\n\nSource: Tamaki et al., Current Biology, 2016\n\n#sleep #travel #hotel #sleepscience #cozy",
+    "ai": true
+   },
+   "yt_status": "published",
+   "yt_url": "https://youtube.com/shorts/64b7piI9-9w",
+   "yt_published_at": "2026-12-09T13:16:10+00:00"
+  },
+  {
+   "id": "yt-catchup-alarms1125",
+   "reel": "somni-ep2",
+   "at": "2026-12-12T22:00:00+09:00",
+   "kind": "reel",
+   "file": "ig/igreel-18063228971806500.mp4",
+   "status": "yt-only",
+   "note": "쇼츠 따라잡기: 인스타 11-25 릴스. 원본은 맥에 있어 인스타가 다시 인코딩한 720p 판을 씀. publish.py는 pending만 보므로 인스타엔 다시 안 올라감",
+   "youtube": {
+    "title": "be honest, how many alarms did it take you this morning? #shorts",
+    "description": "Pavane, the alarm that never starts.\nhttps://pavaneapp.com\n\n#sleep #alarm #morningroutine #cozy #sheep",
+    "ai": false
+   }
+  },
+  {
+   "id": "feed5-reel-api-first",
+   "reel": "feed-meme-5-reel",
+   "at": "2026-12-09T22:00:00+09:00",
+   "kind": "reel",
+   "file": "ig/pavane-feed5-reel-8s.mp4",
+   "cover": "ig/pavane-feed5-cover.jpg",
+   "caption": "Try Pavane free. Link in bio.\n\nSleep music that becomes your alarm.\n\n#bedtime #childhood #adulting #relatable #cozy",
+   "status": "published",
+   "note": "결재함 소셜 피드백 \"올려\" (12-08 21:13). 12-08 22:00은 자막 카드 1편과 겹쳐 12-09 22:00으로 (Claude가 정함). method=api / 12-09 결재함 \"8초판으로 바꿔\" → 8초판으로 교체",
+   "method": "api",
+   "youtube": {
+    "title": "bedtime as a kid vs bedtime now #shorts",
+    "description": "Pavane, the alarm that never starts.\nhttps://pavaneapp.com\n\n#bedtime #childhood #adulting #relatable #cozy",
+    "ai": false
+   },
+   "yt_status": "published",
+   "permalink": "https://www.instagram.com/reel/Dguqd7cNWvr/",
+   "published_at": "2026-12-09T13:16:08+00:00",
+   "yt_url": "https://youtube.com/shorts/ji3wTa6NGZM",
+   "yt_published_at": "2026-12-09T13:16:11+00:00"
+  },
+  {
+   "id": "story-1208",
+   "at": "2026-12-08T21:30:00+09:00",
+   "kind": "story",
+   "file": "ig/story-1208.jpg",
+   "status": "published",
+   "note": "결재함 marketing-stories-1208 예약해 (12-08)",
+   "permalink": "https://www.instagram.com/stories/pavaneapp/4047683400659520472",
+   "published_at": "2026-12-08T14:52:01+00:00"
+  },
+  {
+   "id": "story-1209",
+   "at": "2026-12-09T21:30:00+09:00",
+   "kind": "story",
+   "file": "ig/story-1209.jpg",
+   "status": "published",
+   "note": "결재함 marketing-stories-1208 예약해 (12-08)",
+   "permalink": "https://www.instagram.com/stories/pavaneapp/4048341009083238427",
+   "published_at": "2026-12-09T12:38:03+00:00"
+  },
+  {
+   "id": "story-1210",
+   "at": "2026-12-10T21:30:00+09:00",
+   "kind": "story",
+   "file": "ig/story-1210.jpg",
+   "status": "missed",
+   "note": "결재함 marketing-stories-1208 예약해 (12-08)"
+  },
+  {
+   "id": "story-1211",
+   "at": "2026-12-11T21:30:00+09:00",
+   "kind": "story",
+   "file": "ig/story-1211.jpg",
+   "status": "pending",
+   "note": "결재함 marketing-stories-1208 예약해 (12-08)"
+  },
+  {
+   "id": "story-1212",
+   "at": "2026-12-12T21:30:00+09:00",
+   "kind": "story",
+   "file": "ig/story-1212.jpg",
+   "status": "pending",
+   "note": "결재함 marketing-stories-1208 예약해 (12-08)"
+  },
+  {
+   "id": "story-1213",
+   "at": "2026-12-13T21:30:00+09:00",
+   "kind": "story",
+   "file": "ig/story-1213.jpg",
+   "status": "pending",
+   "note": "결재함 marketing-stories-1208 예약해 (12-08)"
+  },
+  {
+   "id": "story-1214",
+   "at": "2026-12-14T21:30:00+09:00",
+   "kind": "story",
+   "file": "ig/story-1214.jpg",
+   "status": "pending",
+   "note": "결재함 marketing-stories-1208 예약해 (12-08)"
+  },
+  {
+   "id": "captioncard1-1208",
+   "reel": "caption-card-1",
+   "at": "2026-12-08T22:00:00+09:00",
+   "kind": "reel",
+   "file": "ig/pavane-captioncard1-1208.mp4",
+   "cover": "ig/pavane-captioncard1-1208-cover.jpg",
+   "caption": "still groggy 20 minutes after your alarm?\n\nPavane plays sleep music all night and slowly turns it into your wake-up. No alarm ever starts. Link in bio.\n\nSources: Hilditch & McHill, Nat Sci Sleep, 2019 / McFarlane et al., PLOS One, 2020\n\n#sleepmusic #alarmapp #sleepinertia #ambient",
+   "status": "published",
+   "note": "결재함 marketing-caption-card-1-schedule 맥 세션에서 넣어 (12-08)",
+   "method": "api",
+   "youtube": {
+    "title": "still groggy 20 minutes after your alarm? #shorts",
+    "description": "Pavane, the alarm that never starts.\nhttps://pavaneapp.com\n\nSources: Hilditch & McHill, Nat Sci Sleep, 2019 / McFarlane et al., PLOS One, 2020\n\n#sleep #alarm #sleepinertia #morningroutine",
+    "ai": false
+   },
+   "permalink": "https://www.instagram.com/reel/DgsQyh8SkGK/",
+   "published_at": "2026-12-08T14:53:15+00:00",
+   "yt_status": "published",
+   "yt_url": "https://youtube.com/shorts/1MQg3MaDs_M",
+   "yt_published_at": "2026-12-08T14:53:20+00:00"
+  },
+  {
+   "id": "diary-student-1213",
+   "at": "2026-12-13T22:00:00+09:00",
+   "kind": "reel",
+   "file": "ig/pavane-diary-student.mp4",
+   "cover": "ig/pavane-diary-student-cover.jpg",
+   "caption": "Try Pavane free. Link in bio.\n\nSleep music that becomes your alarm.\n\n#sleep #alarm #morningroutine #studentlife #cozy",
+   "status": "pending",
+   "note": "결재함 marketing-diary-student-schedule: 12-11 본인 대화 \"릴스 3편 알아서 예약해줘\"",
+   "youtube": {
+    "title": "tag the friend who is the whole group project #shorts",
+    "description": "Pavane, the alarm that never starts.\nMusic plays all night, and the alarm grows out of it.\nhttps://pavaneapp.com\n\n#sleep #alarm #morningroutine #studentlife #cozy",
+    "ai": false
+   }
+  },
+  {
+   "id": "somni4-1214",
+   "at": "2026-12-14T22:00:00+09:00",
+   "kind": "reel",
+   "file": "ig/pavane-somni4-1214.mp4",
+   "cover": "ig/pavane-somni4-1214-cover.jpg",
+   "caption": "Try Pavane free. Link in bio.\n\nSleep music that becomes your alarm.\n\n#sleep #bedtime #countingsheep #cantsleep #sleepyhead",
+   "status": "pending",
+   "note": "결재함 marketing-somni-ep4-schedule: 12-11 본인 대화 \"릴스 3편 알아서 예약해줘\"",
+   "youtube": {
+    "title": "me at 2 am, still counting sheep #shorts",
+    "description": "Pavane, the alarm that never starts.\nhttps://pavaneapp.com\n\n#sleep #bedtime #countingsheep #cozy #sheep",
+    "ai": false
+   }
+  },
+  {
+   "id": "feed4-reel-1218",
+   "at": "2026-12-18T22:00:00+09:00",
+   "kind": "reel",
+   "file": "ig/pavane-feed4-reel.mp4",
+   "cover": "ig/pavane-feed4-cover.jpg",
+   "caption": "Try Pavane free. Link in bio.\n\nSleep music that becomes your alarm.\n\n#perfectionism #beginnermindset #cozy #relatable #selfcare",
+   "status": "pending",
+   "note": "결재함 marketing-feed-meme-4-schedule: 12-11 본인 대화 \"릴스 3편 알아서 예약해줘\"",
+   "youtube": {
+    "title": "the perfectionist vs the beginner #shorts",
+    "description": "Pavane, the alarm that never starts.\nhttps://pavaneapp.com\n\n#perfectionism #beginnermindset #cozy #relatable",
+    "ai": false
+   }
+  }
+ ]
 }
