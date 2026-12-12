@@ -1,0 +1,10 @@
+// 게시 깨우기 (2026-12-12). GitHub 예약 실행(cron)이 몇 시간씩 늦거나 안 돌아서,
+// Cloudflare 예약 실행이 15분마다 깨운다. 배포: 이 폴더에서 `wrangler deploy`
+// 비밀: `gh auth token | wrangler secret put GH_TOKEN`
+{
+  "name": "pavane-publish-wake",
+  "main": "worker.js",
+  "compatibility_date": "2026-12-08",
+  "workers_dev": false,
+  "triggers": { "crons": ["*/15 * * * *"] }
+}
