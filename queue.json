@@ -210,6 +210,94 @@
         "description": "Pavane, the alarm that never starts.\nhttps://pavaneapp.com\n\n#sleepingpositions #relatable #cozy #bedtime",
         "ai": false
       }
+    },
+    {
+      "id": "talk6-1212",
+      "reel": "talk-ep6-weekend",
+      "at": "2026-12-12T22:00:00+09:00",
+      "kind": "reel",
+      "file": "ig/pavane-talk6-1212.mp4",
+      "cover": "ig/pavane-talk6-1212-cover.jpg",
+      "caption": "can you catch up on sleep on weekends?\n\nTry Pavane free for 14 nights. Link in bio.\n\nSleep music that becomes your alarm.\n\nSource: Depner et al., Current Biology, 2019\n\n#sleep #weekend #sleepscience #morningroutine #cozy",
+      "status": "pending",
+      "note": "결재함 marketing-talk-ep6-schedule 예약해 (12-12)",
+      "youtube": {
+        "title": "can you catch up on sleep on weekends? #shorts",
+        "description": "Pavane, the alarm that never starts.\nhttps://pavaneapp.com\n\nSource: Depner et al., Current Biology, 2019\n\n#sleep #weekend #sleepscience #morningroutine",
+        "ai": true
+      }
+    },
+    {
+      "id": "feed9-reel-1216",
+      "reel": "feed-meme-9-roommate-alarm",
+      "at": "2026-12-16T22:00:00+09:00",
+      "kind": "reel",
+      "file": "ig/pavane-feed9-reel.mp4",
+      "cover": "ig/pavane-feed9-cover.jpg",
+      "caption": "Try Pavane free. Link in bio.\n\nSleep music that becomes your alarm.\n\n#roommate #relatable #alarm #cozy #sleep",
+      "status": "pending",
+      "note": "결재함 marketing-feed-meme-9-schedule 예약해 (12-12)",
+      "youtube": {
+        "title": "when your roommate's alarm has been going off for 20 minutes #shorts",
+        "description": "Pavane, the alarm that never starts.\nhttps://pavaneapp.com\n\n#roommate #relatable #alarm #cozy",
+        "ai": false
+      }
+    },
+    {
+      "id": "story-1215",
+      "at": "2026-12-15T21:30:00+09:00",
+      "kind": "story",
+      "file": "ig/story-1215.jpg",
+      "status": "pending",
+      "note": "결재함 marketing-stories-1215 예약해 (12-12)"
+    },
+    {
+      "id": "story-1216",
+      "at": "2026-12-16T21:30:00+09:00",
+      "kind": "story",
+      "file": "ig/story-1216.jpg",
+      "status": "pending",
+      "note": "결재함 marketing-stories-1215 예약해 (12-12)"
+    },
+    {
+      "id": "story-1217",
+      "at": "2026-12-17T21:30:00+09:00",
+      "kind": "story",
+      "file": "ig/story-1217.jpg",
+      "status": "pending",
+      "note": "결재함 marketing-stories-1215 예약해 (12-12)"
+    },
+    {
+      "id": "story-1218",
+      "at": "2026-12-18T21:30:00+09:00",
+      "kind": "story",
+      "file": "ig/story-1218.jpg",
+      "status": "pending",
+      "note": "결재함 marketing-stories-1215 예약해 (12-12)"
+    },
+    {
+      "id": "story-1219",
+      "at": "2026-12-19T21:30:00+09:00",
+      "kind": "story",
+      "file": "ig/story-1219.jpg",
+      "status": "pending",
+      "note": "결재함 marketing-stories-1215 예약해 (12-12)"
+    },
+    {
+      "id": "story-1220",
+      "at": "2026-12-20T21:30:00+09:00",
+      "kind": "story",
+      "file": "ig/story-1220.jpg",
+      "status": "pending",
+      "note": "결재함 marketing-stories-1215 예약해 (12-12)"
+    },
+    {
+      "id": "story-1221",
+      "at": "2026-12-21T21:30:00+09:00",
+      "kind": "story",
+      "file": "ig/story-1221.jpg",
+      "status": "pending",
+      "note": "결재함 marketing-stories-1215 예약해 (12-12)"
     }
   ]
 }
