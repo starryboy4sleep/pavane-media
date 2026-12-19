@@ -396,6 +396,36 @@
       "yt_status": "published",
       "yt_url": "https://youtube.com/shorts/FDM5p00Q77M",
       "yt_published_at": "2026-12-17T13:02:06+00:00"
+    },
+    {
+      "id": "xmas1-reel-1224",
+      "at": "2026-12-24T22:00:00+09:00",
+      "kind": "reel",
+      "file": "ig/pavane-xmas1-reel.mp4",
+      "cover": "ig/pavane-xmas1-cover.jpg",
+      "caption": "Try Pavane free. Link in bio.\n\nSleep music that becomes your alarm.\n\n#christmaseve #santa #relatable #cozy #sleep",
+      "status": "pending",
+      "note": "결재함 marketing-xmas-reels-schedule 둘 다 이 시각에 예약해 (12-17), 12-19 대화에서 대기열에 넣음",
+      "youtube": {
+        "title": "me trying to stay up for Santa #shorts",
+        "description": "Pavane, the alarm that never starts.\nhttps://pavaneapp.com\n\n#christmaseve #santa #relatable #cozy #sleep",
+        "ai": false
+      }
+    },
+    {
+      "id": "xmas2-reel-1225",
+      "at": "2026-12-25T22:00:00+09:00",
+      "kind": "reel",
+      "file": "ig/pavane-xmas2-reel.mp4",
+      "cover": "ig/pavane-xmas2-cover.jpg",
+      "caption": "Try Pavane free. Link in bio.\n\nSleep music that becomes your alarm.\n\n#christmasmorning #alarm #sleepmusic #cozy #sleep",
+      "status": "pending",
+      "note": "결재함 marketing-xmas-reels-schedule 둘 다 이 시각에 예약해 (12-17), 12-19 대화에서 대기열에 넣음",
+      "youtube": {
+        "title": "your alarm on Christmas morning #shorts",
+        "description": "Pavane, the alarm that never starts.\nhttps://pavaneapp.com\n\n#christmasmorning #alarm #sleepmusic #cozy #sleep",
+        "ai": false
+      }
     }
   ]
 }
