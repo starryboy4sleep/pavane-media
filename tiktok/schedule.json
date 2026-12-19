@@ -135,6 +135,30 @@
    "file": "tiktok/pavane-tt-sand5.mp4",
    "metricool_id": 468742984,
    "group": "sand5-reel-1217"
+  },
+  {
+   "id": "tt-groupalarm-1222",
+   "at": "2026-12-22T22:00:00+09:00",
+   "title": "my alarm on a group trip",
+   "file": "tiktok/pavane-tt-groupalarm.mp4",
+   "metricool_id": 475495336,
+   "group": "groupalarm-reel-1222"
+  },
+  {
+   "id": "tt-xmas1-1224",
+   "at": "2026-12-24T22:00:00+09:00",
+   "title": "me trying to stay up for Santa",
+   "file": "tiktok/pavane-tt-xmas1.mp4",
+   "metricool_id": 475495358,
+   "group": "xmas1-reel-1224"
+  },
+  {
+   "id": "tt-xmas2-1225",
+   "at": "2026-12-25T22:00:00+09:00",
+   "title": "your alarm on Christmas morning",
+   "file": "tiktok/pavane-tt-xmas2.mp4",
+   "metricool_id": 475495382,
+   "group": "xmas2-reel-1225"
   }
  ]
 }
