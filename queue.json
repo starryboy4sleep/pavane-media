@@ -473,6 +473,22 @@
         "description": "Pavane, the alarm that never starts.\nhttps://pavaneapp.com\n\n#blankethog #couplehumor #relatable #cozy #sleep",
         "ai": false
       }
+    },
+    {
+      "id": "talk8-0104",
+      "reel": "talk-ep8-nap",
+      "at": "2027-01-04T22:00:00+09:00",
+      "kind": "reel",
+      "file": "ig/pavane-talk8-0104.mp4",
+      "cover": "ig/pavane-talk8-0104-cover.jpg",
+      "caption": "is a 5 minute nap worth it?\n\nTry Pavane free. Link in bio.\n\nSleep music that becomes your alarm.\n\nSource: Brooks & Lack, Sleep, 2006\n\n#sleep #nap #powernap #sleepscience #cozy",
+      "status": "pending",
+      "note": "결재함 marketing-talk-ep8-plan 예약해 (12-20)",
+      "youtube": {
+        "title": "is a 5 minute nap worth it? #shorts",
+        "description": "Pavane, the sleep music alarm.\nhttps://pavaneapp.com\n\nSource: Brooks & Lack, Sleep, 2006\n\n#sleep #nap #powernap #sleepscience",
+        "ai": true
+      }
     }
   ]
 }
