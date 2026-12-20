@@ -91,10 +91,10 @@
   },
   {
    "id": "tt-feed7-1220",
-   "at": "2026-12-21T22:00:00+09:00",
+   "at": "2027-01-08T22:00:00+09:00",
    "title": "which one are you?",
    "file": "tiktok/pavane-tt-feed7.mp4",
-   "metricool_id": 476965791,
+   "metricool_id": 477129416,
    "group": "feed7-reel-1220"
   },
   {
@@ -163,18 +163,18 @@
   },
   {
    "id": "tt-feed11-1227",
-   "at": "2026-12-27T22:00:00+09:00",
+   "at": "2027-01-03T22:00:00+09:00",
    "title": "friday night vs sunday night",
    "file": "tiktok/pavane-tt-feed11.mp4",
-   "metricool_id": 475647421,
+   "metricool_id": 477129402,
    "group": "feed11-reel-1227"
   },
   {
    "id": "tt-feed13-1229",
-   "at": "2026-12-29T22:00:00+09:00",
+   "at": "2027-01-10T22:00:00+09:00",
    "title": "my side vs your side of the bed",
    "file": "tiktok/pavane-tt-feed13.mp4",
-   "metricool_id": 475743843,
+   "metricool_id": 477129428,
    "group": "feed13-reel-1229"
   },
   {
@@ -193,6 +193,14 @@
    "metricool_id": 477040365,
    "error": "Metricool 계정 한도 초과",
    "group": "talknotes-1220"
+  },
+  {
+   "id": "tt-talk7-0106",
+   "at": "2027-01-06T22:00:00+09:00",
+   "title": "do you really need 8 hours of sleep?",
+   "file": "tiktok/pavane-tt-talk7.mp4",
+   "metricool_id": 477129900,
+   "group": "talk7-1223"
   }
  ]
 }
