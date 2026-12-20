@@ -512,6 +512,22 @@
       "yt_status": "published",
       "yt_url": "https://youtube.com/shorts/eoU482CkJGc",
       "yt_published_at": "2026-12-20T14:11:56+00:00"
+    },
+    {
+      "id": "talk7-1223",
+      "reel": "talk-ep7-eight-hours",
+      "at": "2026-12-23T22:00:00+09:00",
+      "kind": "reel",
+      "file": "ig/pavane-talk7-1223.mp4",
+      "cover": "ig/pavane-talk7-1223-cover.jpg",
+      "caption": "do you really need 8 hours of sleep?\n\nTry Pavane free. Link in bio.\n\nSleep music that becomes your alarm.\n\nSource: Watson et al., Sleep, 2015\n\n#sleep #8hours #sleepscience #bedtime #cozy",
+      "status": "pending",
+      "note": "12-21 본인 대화 \"ㄱ\" (12-23 22:00 인스타·쇼츠)",
+      "youtube": {
+        "title": "do you really need 8 hours of sleep? #shorts",
+        "description": "Pavane, the sleep music alarm.\nhttps://pavaneapp.com\n\nSource: Watson et al., Sleep, 2015\n\n#sleep #8hours #sleepscience #bedtime",
+        "ai": true
+      }
     }
   ]
 }
