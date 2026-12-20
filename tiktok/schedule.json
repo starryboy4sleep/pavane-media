@@ -79,7 +79,8 @@
    "at": "2026-12-20T21:00:00+09:00",
    "title": "how many alarms did it take you this morning?",
    "file": "tiktok/pavane-tt-somni2.mp4",
-   "metricool_id": 463419131
+   "metricool_id": 463419131,
+   "error": "Metricool 계정 한도 초과"
   },
   {
    "id": "tt-diary-office-1221",
@@ -190,6 +191,7 @@
    "title": "my sleep music is learning to talk",
    "file": "tiktok/pavane-tt-talknotes.mp4",
    "metricool_id": 477040365,
+   "error": "Metricool 계정 한도 초과",
    "group": "talknotes-1220"
   }
  ]
