@@ -336,8 +336,10 @@
       "at": "2026-12-21T21:30:00+09:00",
       "kind": "story",
       "file": "ig/story-1221.jpg",
-      "status": "pending",
-      "note": "결재함 marketing-stories-1215 예약해 (12-12)"
+      "status": "published",
+      "note": "결재함 marketing-stories-1215 예약해 (12-12)",
+      "permalink": "https://www.instagram.com/stories/pavaneapp/4057034700019612915",
+      "published_at": "2026-12-21T12:31:24+00:00"
     },
     {
       "id": "eu-reel-1213",
