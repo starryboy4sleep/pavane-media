@@ -535,6 +535,22 @@
         "description": "Pavane, the sleep music alarm.\nhttps://pavaneapp.com\n\nSource: Watson et al., Sleep, 2015\n\n#sleep #8hours #sleepscience #bedtime",
         "ai": true
       }
+    },
+    {
+      "id": "talk9-0107",
+      "reel": "talk-ep9-before-alarm",
+      "at": "2027-01-07T22:00:00+09:00",
+      "kind": "reel",
+      "file": "ig/pavane-talk9-0107.mp4",
+      "cover": "ig/pavane-talk9-0107-cover.jpg",
+      "caption": "Send this to a friend who wakes up at 6:59 too.\n\nwhy do I wake up before my alarm?\n\nTry Pavane free. Link in bio.\n\nSleep music that becomes your alarm.\n\nSources: Born et al., Nature, 1999 · Aritake et al., BMC Neuroscience, 2012\n\n#sleep #alarm #sleepscience #morning #cozy",
+      "status": "pending",
+      "note": "본인 결재함 `예약해` (12-21 00:48), 공유 끝 장면 12-22 렌더판",
+      "youtube": {
+        "title": "why do I wake up before my alarm? #shorts",
+        "description": "Pavane, the sleep music alarm.\nhttps://pavaneapp.com\n\nSources: Born et al., Nature, 1999 · Aritake et al., BMC Neuroscience, 2012\n\n#sleep #alarm #sleepscience #morning",
+        "ai": true
+      }
     }
   ]
 }
