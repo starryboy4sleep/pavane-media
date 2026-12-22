@@ -551,6 +551,22 @@
         "description": "Pavane, the sleep music alarm.\nhttps://pavaneapp.com\n\nSources: Born et al., Nature, 1999 · Aritake et al., BMC Neuroscience, 2012\n\n#sleep #alarm #sleepscience #morning",
         "ai": true
       }
+    },
+    {
+      "id": "snooze-1230",
+      "reel": "somni-snooze",
+      "at": "2026-12-30T22:00:00+09:00",
+      "kind": "reel",
+      "file": "ig/pavane-somni-snooze-1230.mp4",
+      "cover": "ig/pavane-somni-snooze-1230-cover.jpg",
+      "caption": "Try Pavane free. Link in bio.\n\nSleep music that becomes your alarm.\n\n#sleep #snooze #morning #sleepyhead #relatable",
+      "status": "pending",
+      "note": "12-22 본인 대화 \"ㅇㅇ 12-30 22:00에 예약해\" (인스타·쇼츠, 틱톡은 12월 한도 참)",
+      "youtube": {
+        "title": "me: i'll get up at 6:50 #shorts",
+        "description": "Pavane, the sleep music alarm.\nhttps://pavaneapp.com\n\n#sleep #snooze #morning #relatable",
+        "ai": false
+      }
     }
   ]
 }
