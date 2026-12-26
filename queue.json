@@ -667,6 +667,22 @@
         "description": "Send this to the friend who never makes it to midnight.\n\nPavane, the sleep music alarm.\nhttps://pavaneapp.com\n\n#newyearseve #happynewyear #sleepyhead #relatable",
         "ai": false
       }
+    },
+    {
+      "id": "resolution-0101",
+      "reel": "resolution-0101",
+      "at": "2027-01-01T22:00:00+09:00",
+      "kind": "reel",
+      "file": "ig/pavane-resolution-0101.mp4",
+      "cover": "ig/pavane-resolution-0101-cover.jpg",
+      "caption": "Send this to the friend who said \"new year, new me.\"\n\nTry Pavane free. Link in bio.\n\nSleep music that becomes your alarm.\n\n#newyearsresolution #2027goals #morning #relatable #sleep",
+      "status": "pending",
+      "note": "12-26 본인 대화 \"예약해\" (v3 14초, 인스타·쇼츠)",
+      "youtube": {
+        "title": "2027 goal: wake up early #shorts",
+        "description": "Send this to the friend who said \"new year, new me.\"\n\nPavane, the sleep music alarm.\nhttps://pavaneapp.com\n\n#newyearsresolution #2027goals #morning #relatable",
+        "ai": false
+      }
     }
   ]
 }
