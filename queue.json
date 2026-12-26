@@ -619,6 +619,22 @@
         "description": "Pavane, sleep music that becomes your alarm.\nhttps://pavaneapp.com\n\n#sleep #sleepy #sleepmusic #cozy #sheep",
         "ai": false
       }
+    },
+    {
+      "id": "info1-1231",
+      "reel": "info1-alarmfix",
+      "at": "2026-12-31T22:00:00+09:00",
+      "kind": "reel",
+      "file": "ig/pavane-info1-alarmfix-1231.mp4",
+      "cover": "ig/pavane-info1-alarmfix-1231-cover.jpg",
+      "caption": "Send this to someone with a terrible alarm.\n\nTry Pavane free. Link in bio.\n\nSleep music that becomes your alarm.\n\nSource: McFarlane et al., PLOS One, 2020\n\n#sleep #alarm #morning #sleepscience #sleepmusic",
+      "status": "pending",
+      "note": "12-26 본인 대화 \"예약해\" (12-31 22:00, 인스타·쇼츠. 틱톡은 12월 한도 참)",
+      "youtube": {
+        "title": "change one thing about your alarm #shorts",
+        "description": "Send this to someone with a terrible alarm.\n\nPavane, the sleep music alarm.\nhttps://pavaneapp.com\n\nSource: McFarlane et al., PLOS One, 2020\n\n#sleep #alarm #morning #sleepscience",
+        "ai": true
+      }
     }
   ]
 }
