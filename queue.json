@@ -635,6 +635,22 @@
         "description": "Send this to someone with a terrible alarm.\n\nPavane, the sleep music alarm.\nhttps://pavaneapp.com\n\nSource: McFarlane et al., PLOS One, 2020\n\n#sleep #alarm #morning #sleepscience",
         "ai": true
       }
+    },
+    {
+      "id": "intro4-0102",
+      "reel": "intro4-question",
+      "at": "2027-01-02T22:00:00+09:00",
+      "kind": "reel",
+      "file": "ig/pavane-intro4-question-0102.mp4",
+      "cover": "ig/pavane-intro4-question-0102-cover.jpg",
+      "caption": "Send this to a friend who sleeps to music and still sets an alarm.\n\nTry Pavane free. Link in bio.\n\nSleep music that becomes your alarm.\n\n#sleep #sleepmusic #alarm #bedtime #cozy",
+      "status": "pending",
+      "note": "12-26 본인 대화 \"예약해\" (인스타·쇼츠 1-02 22:00, 틱톡 1-11 22:00)",
+      "youtube": {
+        "title": "do you fall asleep to sleep music? #shorts",
+        "description": "Send this to a friend who sleeps to music and still sets an alarm.\n\nPavane, the sleep music alarm.\nhttps://pavaneapp.com\n\n#sleep #sleepmusic #alarm #bedtime",
+        "ai": true
+      }
     }
   ]
 }
