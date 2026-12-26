@@ -621,15 +621,15 @@
       }
     },
     {
-      "id": "info1-1231",
+      "id": "info1-0103",
       "reel": "info1-alarmfix",
-      "at": "2026-12-31T22:00:00+09:00",
+      "at": "2027-01-03T22:00:00+09:00",
       "kind": "reel",
       "file": "ig/pavane-info1-alarmfix-1231.mp4",
       "cover": "ig/pavane-info1-alarmfix-1231-cover.jpg",
       "caption": "Send this to someone with a terrible alarm.\n\nTry Pavane free. Link in bio.\n\nSleep music that becomes your alarm.\n\nSource: McFarlane et al., PLOS One, 2020\n\n#sleep #alarm #morning #sleepscience #sleepmusic",
       "status": "pending",
-      "note": "12-26 본인 대화 \"예약해\" (12-31 22:00, 인스타·쇼츠. 틱톡은 12월 한도 참)",
+      "note": "12-26 본인 대화 \"예약해\" (12-31 22:00, 인스타·쇼츠. 틱톡은 12월 한도 참). 같은 날 본인 \"예약하고 옮겨\"로 1-03 22:00로 옮김",
       "youtube": {
         "title": "change one thing about your alarm #shorts",
         "description": "Send this to someone with a terrible alarm.\n\nPavane, the sleep music alarm.\nhttps://pavaneapp.com\n\nSource: McFarlane et al., PLOS One, 2020\n\n#sleep #alarm #morning #sleepscience",
@@ -650,6 +650,22 @@
         "title": "do you fall asleep to sleep music? #shorts",
         "description": "Send this to a friend who sleeps to music and still sets an alarm.\n\nPavane, the sleep music alarm.\nhttps://pavaneapp.com\n\n#sleep #sleepmusic #alarm #bedtime",
         "ai": true
+      }
+    },
+    {
+      "id": "nye-1231",
+      "reel": "nye-midnight",
+      "at": "2026-12-31T22:00:00+09:00",
+      "kind": "reel",
+      "file": "ig/pavane-nye-1231.mp4",
+      "cover": "ig/pavane-nye-1231-cover.jpg",
+      "caption": "Send this to the friend who never makes it to midnight.\n\nTry Pavane free. Link in bio.\n\nSleep music that becomes your alarm.\n\n#newyearseve #happynewyear #sleepyhead #relatable #sleep",
+      "status": "pending",
+      "note": "12-26 본인 대화 \"예약하고 옮겨\" (v8 10초, 인스타·쇼츠. 틱톡은 12월 한도 참)",
+      "youtube": {
+        "title": "i'm staying up till midnight #shorts",
+        "description": "Send this to the friend who never makes it to midnight.\n\nPavane, the sleep music alarm.\nhttps://pavaneapp.com\n\n#newyearseve #happynewyear #sleepyhead #relatable",
+        "ai": false
       }
     }
   ]
