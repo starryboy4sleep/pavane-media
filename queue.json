@@ -693,6 +693,52 @@
         "description": "Send this to the friend who said \"new year, new me.\"\n\nPavane, the sleep music alarm.\nhttps://pavaneapp.com\n\n#newyearsresolution #2027goals #morning #relatable",
         "ai": false
       }
+    },
+    {
+      "id": "feed16-reel-0106",
+      "reel": "marketing-hook26-11",
+      "at": "2027-01-06T22:00:00+09:00",
+      "kind": "reel",
+      "file": "ig/pavane-feed16-reel-0106.mp4",
+      "cover": "ig/pavane-feed16-cover-0106.jpg",
+      "caption": "Send this to the friend who is awake for one of these reasons.\n\nTry Pavane free. Link in bio.\n\nSleep music that becomes your alarm.\n\n#cantsleep #insomnia #relatable #bedtime #sleep",
+      "status": "pending",
+      "note": "12-28 결재함 \"예약해\" (훅 11번 네 칸, v3 8초, 인스타·쇼츠·틱톡)",
+      "youtube": {
+        "title": "why are you still awake? #shorts",
+        "description": "Send this to the friend who is awake for one of these reasons.\n\nPavane, the sleep music alarm.\nhttps://pavaneapp.com\n\n#cantsleep #insomnia #relatable #bedtime",
+        "ai": false
+      }
+    },
+    {
+      "id": "talk10-0113",
+      "reel": "talk-ep10-todo-list",
+      "at": "2027-01-13T22:00:00+09:00",
+      "kind": "reel",
+      "file": "ig/pavane-talk10-0113.mp4",
+      "cover": "ig/pavane-talk10-0113-cover.jpg",
+      "caption": "Send this to a friend who plans tomorrow at 2 a.m.\n\nSleep music that becomes your alarm.\nTry it free. Link in bio.\n\nSource: Scullin et al., Journal of Experimental Psychology: General, 2018 (57 healthy adults, to-do list vs. list of finished tasks)\n\n#cantsleep #todolist #overthinking #bedtime #sleep",
+      "status": "pending",
+      "note": "12-28 결재함 \"예약해\" (대화형 10편 51초, 인스타·쇼츠·틱톡)",
+      "youtube": {
+        "title": "can't stop thinking about tomorrow? #shorts",
+        "description": "Send this to a friend who plans tomorrow at 2 a.m.\n\nPavane, the sleep music alarm.\nhttps://pavaneapp.com\n\nSource: Scullin et al., Journal of Experimental Psychology: General, 2018\n\n#cantsleep #todolist #overthinking #bedtime",
+        "ai": true
+      }
+    },
+    {
+      "id": "yt-feed14-0105",
+      "reel": "feed-meme-14-asleep",
+      "at": "2027-01-05T22:00:00+09:00",
+      "kind": "reel",
+      "file": "ig/pavane-feed14-reel.mp4",
+      "status": "yt-only",
+      "note": "12-28 결재함 \"A 큰 폰\" (쇼츠 전용, 인스타 안 올림. publish.py는 status pending만 봄)",
+      "youtube": {
+        "title": "what do you fall asleep to? #shorts",
+        "description": "Pavane, the sleep music alarm.\nhttps://pavaneapp.com\n\n#sleepmusic #bedtime #relatable #cozy",
+        "ai": false
+      }
     }
   ]
 }
