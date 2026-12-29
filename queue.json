@@ -654,13 +654,14 @@
       "file": "ig/pavane-intro4-question-0102.mp4",
       "cover": "ig/pavane-intro4-question-0102-cover.jpg",
       "caption": "Send this to a friend who sleeps to music and still sets an alarm.\n\nTry Pavane free. Link in bio.\n\nSleep music that becomes your alarm.\n\n#sleep #sleepmusic #alarm #bedtime #cozy",
-      "status": "pending",
-      "note": "12-26 본인 대화 \"예약해\" (인스타·쇼츠 1-02 22:00, 틱톡 1-11 22:00)",
+      "status": "cancelled",
+      "note": "12-26 본인 대화 \"예약해\" (인스타·쇼츠 1-02 22:00, 틱톡 1-11 22:00) → 12-29 본인 대화 \"질문형은 취소해\" (옛 앱 화면)",
       "youtube": {
         "title": "do you fall asleep to sleep music? #shorts",
         "description": "Send this to a friend who sleeps to music and still sets an alarm.\n\nPavane, the sleep music alarm.\nhttps://pavaneapp.com\n\n#sleep #sleepmusic #alarm #bedtime",
         "ai": true
-      }
+      },
+      "yt_status": "cancelled"
     },
     {
       "id": "nye-1231",
@@ -738,6 +739,22 @@
         "title": "what do you fall asleep to? #shorts",
         "description": "Pavane, the sleep music alarm.\nhttps://pavaneapp.com\n\n#sleepmusic #bedtime #relatable #cozy",
         "ai": false
+      }
+    },
+    {
+      "id": "plain1-1229",
+      "reel": "plain1-explainer",
+      "at": "2026-12-29T23:30:00+09:00",
+      "kind": "reel",
+      "file": "ig/pavane-plain1-1229.mp4",
+      "cover": "ig/pavane-plain1-1229-cover.jpg",
+      "caption": "Send this to a friend who falls asleep to music.\n\nTry Pavane free. Link in bio.\n\nSleep music that becomes your alarm.\n\n#sleep #sleepmusic #alarm #bedtime #cozy",
+      "status": "pending",
+      "note": "12-29 본인 대화 \"ㅇㅇ 23:30에 예약하고\" (인스타·쇼츠, 프로필 고정용)",
+      "youtube": {
+        "title": "don't set an alarm tonight #shorts",
+        "description": "Send this to a friend who falls asleep to music.\n\nPavane, the sleep music alarm.\nhttps://pavaneapp.com\n\n#sleep #sleepmusic #alarm #bedtime",
+        "ai": true
       }
     }
   ]
