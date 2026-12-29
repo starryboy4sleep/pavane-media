@@ -87,14 +87,14 @@
       "at": "2027-01-12T22:00:00+09:00",
       "title": "tag the coworker who calls a 40-minute meeting a \"quick sync\"",
       "file": "tiktok/pavane-tt-diary-office-v2.mp4",
-      "metricool_id": 481786966
+      "metricool_id": 491709018
     },
     {
       "id": "tt-feed7-1220",
       "at": "2027-01-08T22:00:00+09:00",
       "title": "which one are you?",
       "file": "tiktok/pavane-tt-feed7.mp4",
-      "metricool_id": 481785325,
+      "metricool_id": 491708720,
       "group": "feed7-reel-1220"
     },
     {
@@ -166,7 +166,7 @@
       "at": "2027-01-03T22:00:00+09:00",
       "title": "friday night vs sunday night",
       "file": "tiktok/pavane-tt-feed11.mp4",
-      "metricool_id": 481784778,
+      "metricool_id": 491702746,
       "group": "feed11-reel-1227"
     },
     {
@@ -174,7 +174,7 @@
       "at": "2027-01-10T22:00:00+09:00",
       "title": "my side vs your side of the bed",
       "file": "tiktok/pavane-tt-feed13.mp4",
-      "metricool_id": 481785377,
+      "metricool_id": 491708953,
       "group": "feed13-reel-1229"
     },
     {
@@ -182,7 +182,7 @@
       "at": "2027-01-04T22:00:00+09:00",
       "title": "is a 5 minute nap worth it?",
       "file": "tiktok/pavane-tt-talk8.mp4",
-      "metricool_id": 481785214,
+      "metricool_id": 491708513,
       "group": "talk8-0104"
     },
     {
@@ -199,7 +199,7 @@
       "at": "2027-01-06T22:00:00+09:00",
       "title": "do you really need 8 hours of sleep?",
       "file": "tiktok/pavane-tt-talk7.mp4",
-      "metricool_id": 481785232,
+      "metricool_id": 491708620,
       "group": "talk7-1223"
     },
     {
@@ -207,7 +207,7 @@
       "at": "2027-01-07T22:00:00+09:00",
       "title": "why do I wake up before my alarm?",
       "file": "tiktok/pavane-tt-talk9.mp4",
-      "metricool_id": 481785292,
+      "metricool_id": 491708681,
       "group": "talk9-0107"
     },
     {
@@ -215,7 +215,7 @@
       "at": "2027-01-09T22:00:00+09:00",
       "title": "send this to the friend with nine alarms",
       "file": "tiktok/pavane-tt-nine-alarms.mp4",
-      "metricool_id": 481785347,
+      "metricool_id": 491708747,
       "group": "nine-alarms-0109"
     },
     {
@@ -223,23 +223,23 @@
       "at": "2027-01-05T22:00:00+09:00",
       "title": "change one thing about your alarm",
       "file": "tiktok/pavane-tt-info1-alarmfix.mp4",
-      "metricool_id": 486235223,
+      "metricool_id": 491708563,
       "group": "info1-0103"
     },
     {
-      "id": "tt-intro4-0111",
+      "id": "tt-plain1-0111",
       "at": "2027-01-11T22:00:00+09:00",
-      "title": "do you fall asleep to sleep music?",
-      "file": "tiktok/pavane-tt-intro4-question.mp4",
-      "metricool_id": 486243329,
-      "group": "intro4-0102"
+      "title": "don't set an alarm tonight",
+      "file": "ig/pavane-plain1-1229.mp4",
+      "metricool_id": 491708986,
+      "group": "plain1-1229"
     },
     {
       "id": "tt-somni-doze-0113",
       "at": "2027-01-13T22:00:00+09:00",
       "title": "just resting my eyes",
       "file": "tiktok/pavane-tt-somni-doze.mp4",
-      "metricool_id": 486247875,
+      "metricool_id": 491709059,
       "group": "somni-doze-1226"
     },
     {
@@ -247,7 +247,7 @@
       "at": "2027-01-01T22:00:00+09:00",
       "title": "2027 goal: wake up early",
       "file": "ig/pavane-resolution-0101.mp4",
-      "metricool_id": 486301322,
+      "metricool_id": 491693540,
       "group": "resolution-0101"
     },
     {
@@ -255,7 +255,7 @@
       "at": "2027-01-14T22:00:00+09:00",
       "title": "why are you still awake?",
       "file": "tiktok/pavane-tt-feed16.mp4",
-      "metricool_id": 491038240,
+      "metricool_id": 491709087,
       "group": "feed16-reel-0106"
     },
     {
@@ -263,7 +263,7 @@
       "at": "2027-01-15T22:00:00+09:00",
       "title": "can't stop thinking about tomorrow?",
       "file": "tiktok/pavane-tt-talk10.mp4",
-      "metricool_id": 491038288,
+      "metricool_id": 491709116,
       "group": "talk10-0113"
     },
     {
@@ -271,7 +271,7 @@
       "at": "2027-01-16T22:00:00+09:00",
       "title": "how many alarms did it take you this morning?",
       "file": "tiktok/pavane-tt-somni2.mp4",
-      "metricool_id": 491480681
+      "metricool_id": 491709157
     }
   ]
 }
