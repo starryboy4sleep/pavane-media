@@ -671,19 +671,18 @@
     {
       "id": "nye-1231",
       "reel": "nye-midnight",
-      "at": "2026-12-31T22:00:00+09:00",
+      "at": "2027-01-01T14:01:02+09:00",
       "kind": "reel",
       "file": "ig/pavane-nye-1231.mp4",
       "cover": "ig/pavane-nye-1231-cover.jpg",
       "caption": "Send this to the friend who never makes it to midnight.\n\nTry Pavane free. Link in bio.\n\nSleep music that becomes your alarm.\n\n#bedtime #newyearseve #happynewyear #sleepyhead #relatable",
-      "status": "failed",
-      "note": "12-26 본인 대화 \"예약하고 옮겨\" (v8 10초, 인스타·쇼츠. 틱톡은 12월 한도 참)",
+      "status": "pending",
+      "note": "12-26 본인 대화 \"예약하고 옮겨\" (v8 10초, 인스타·쇼츠. 틱톡은 12월 한도 참) → 12-31 22:00 인스타만 실패(컨테이너 상태 ERROR, 원인 미확인) → 1-01 본인 대화로 인스타 다시 올림",
       "youtube": {
         "title": "i'm staying up till midnight #shorts",
         "description": "Send this to the friend who never makes it to midnight.\n\nPavane, the sleep music alarm.\nhttps://pavaneapp.com\n\n#bedtime #newyearseve #happynewyear #sleepyhead #relatable",
         "ai": false
       },
-      "error": "컨테이너 상태 ERROR",
       "yt_status": "published",
       "yt_url": "https://youtube.com/shorts/BLoBonIbAGY",
       "yt_published_at": "2026-12-31T13:01:50+00:00"
