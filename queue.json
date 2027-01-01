@@ -771,6 +771,33 @@
       "yt_status": "published",
       "yt_url": "https://youtube.com/shorts/0lctc3bmPRE",
       "yt_published_at": "2026-12-29T14:33:07+00:00"
+    },
+    {
+      "id": "sb-zen-0102",
+      "account": "starryboy4sleep",
+      "at": "2027-01-02T22:00:00+09:00",
+      "kind": "reel",
+      "file": "starryboy/zen-reel.mp4",
+      "caption": "Zen.\nSoft bass, warm pads and one piano melody that keeps coming back.\n\n#sleepmusic #ambient #ambientmusic #starryboy",
+      "status": "pending"
+    },
+    {
+      "id": "sb-embrace-the-calm-0104",
+      "account": "starryboy4sleep",
+      "at": "2027-01-04T22:00:00+09:00",
+      "kind": "reel",
+      "file": "starryboy/embrace-the-calm-reel.mp4",
+      "caption": "Embrace the Calm.\nSomething slow for the end of the day.\n\n#sleepmusic #ambient #ambientmusic #starryboy",
+      "status": "pending"
+    },
+    {
+      "id": "sb-stars-above-the-lake-0106",
+      "account": "starryboy4sleep",
+      "at": "2027-01-06T22:00:00+09:00",
+      "kind": "reel",
+      "file": "starryboy/stars-above-the-lake-reel.mp4",
+      "caption": "Stars Above the Lake.\nOut now, one year after my first track.\n\n#sleepmusic #ambient #ambientmusic #starryboy",
+      "status": "pending"
     }
   ]
 }

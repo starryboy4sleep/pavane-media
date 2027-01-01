@@ -22,6 +22,7 @@ jobs:
         run: python3 publish.py
         env:
           META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
+          META_TOKEN_STARRYBOY: ${{ secrets.META_TOKEN_STARRYBOY }}
       - name: publish due shorts (YouTube)
         if: always()
         run: python3 publish_yt.py
