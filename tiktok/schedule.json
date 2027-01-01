@@ -272,6 +272,14 @@
       "title": "how many alarms did it take you this morning?",
       "file": "tiktok/pavane-tt-somni2.mp4",
       "metricool_id": 491709157
+    },
+    {
+      "id": "tt-snooze-0102",
+      "at": "2027-01-02T22:00:00+09:00",
+      "title": "me: i'll get up at 6:50",
+      "file": "ig/pavane-somni-snooze-1230.mp4",
+      "metricool_id": 497047572,
+      "group": "snooze-1230"
     }
   ]
 }
