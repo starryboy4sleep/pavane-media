@@ -590,13 +590,18 @@
       "file": "ig/pavane-somni-snooze-1230.mp4",
       "cover": "ig/pavane-somni-snooze-1230-cover.jpg",
       "caption": "Try Pavane free. Link in bio.\n\nSleep music that becomes your alarm.\n\n#wakingup #snooze #fivemoreminutes #sleepyhead #relatable",
-      "status": "pending",
+      "status": "published",
       "note": "12-22 본인 대화 \"ㅇㅇ 12-30 22:00에 예약해\" (인스타·쇼츠, 틱톡은 12월 한도 참) → 12-29 본인 대화 \"스누즈 편은 1월 2일로 옮겨\" → 1-01 결재함 \"바꾸고 예약해\": 놀라는 판 v9와 새 커버로 교체함",
       "youtube": {
         "title": "me: i'll get up at 6:50 #shorts",
         "description": "Pavane, the sleep music alarm.\nhttps://pavaneapp.com\n\n#wakingup #snooze #fivemoreminutes #sleepyhead #relatable",
         "ai": false
-      }
+      },
+      "permalink": "https://www.instagram.com/reel/Dhsb7QTosLd/",
+      "published_at": "2027-01-02T13:02:16+00:00",
+      "yt_status": "published",
+      "yt_url": "https://youtube.com/shorts/W_fodVaQMj0",
+      "yt_published_at": "2027-01-02T13:03:01+00:00"
     },
     {
       "id": "nine-alarms-0109",
@@ -784,7 +789,9 @@
       "kind": "reel",
       "file": "starryboy/zen-reel.mp4",
       "caption": "Zen.\nSoft bass, warm pads and one piano melody that keeps coming back.\n\n#sleepmusic #ambient #ambientmusic #starryboy",
-      "status": "pending"
+      "status": "published",
+      "permalink": "https://www.instagram.com/reel/DhscDEiydyX/",
+      "published_at": "2027-01-02T13:02:58+00:00"
     },
     {
       "id": "sb-embrace-the-calm-0104",
